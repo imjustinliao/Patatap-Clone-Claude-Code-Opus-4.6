@@ -1,17 +1,47 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <title>Patatap</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <canvas id="canvas"></canvas>
-  <div id="theme-dots" aria-label="Current theme"></div>
-  <div id="hint">Click anywhere to play</div>
-  <script type="module" src="js/main.js"></script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+    <title>Patatap - Claude Code</title>
+    <meta
+      name="description"
+      content="A Patatap-inspired audiovisual playground – tap or press keys to create music and visuals."
+    />
+
+    <!-- Open Graph / Link preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Patatap - Claude Code" />
+    <meta
+      property="og:description"
+      content="A Patatap-inspired audiovisual playground – tap or press keys to create music and visuals."
+    />
+    <!-- Use an absolute URL for best compatibility: replace with your GitHub Pages URL if desired -->
+    <meta property="og:image" content="card.png" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Patatap - Claude Code" />
+    <meta
+      name="twitter:description"
+      content="A Patatap-inspired audiovisual playground – tap or press keys to create music and visuals."
+    />
+    <meta name="twitter:image" content="card.png" />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="canvas"></canvas>
+    <div id="theme-dots" aria-label="Current theme"></div>
+    <div id="hint">Click anywhere to play</div>
+    <script type="module" src="js/main.js"></script>
+  </body>
 </html>
